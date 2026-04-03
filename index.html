@@ -4,96 +4,334 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>LÜKS Tournament</title>
-
-    <link rel="stylesheet" href="style.css">
+    <title>LUKS Tournament</title>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css2?family=Jost:wght@500;600&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <style>
+        body {
+            margin: 0;
+            background: #2E1329;
+        }
+
+        #html-content-type-area {
+            color: #fff;
+            font-family: 'Jost', sans-serif;
+            background: #2E1329;
+        }
+
+        #html-content-type-area * {
+            box-sizing: border-box;
+        }
+
+        #html-content-type-area .container {
+            display: flex;
+            flex-direction: column;
+            gap: 65px;
+            max-width: 1072px;
+            margin: 0 auto;
+            padding: 26px;
+        }
+
+        #html-content-type-area .banner img {
+            display: block;
+            width: 100%;
+            border-radius: 16px;
+        }
+
+        #html-content-type-area .info {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 16px;
+            padding: 30px;
+            border-radius: 16px;
+            text-align: center;
+            color: #fff;
+            background:
+                radial-gradient(circle at top left, rgba(105, 38, 148, 0.6) 0%, transparent 120px),
+                radial-gradient(ellipse 300px 120px at top center, rgba(105, 38, 148, 0.5) 0%, transparent 70%),
+                #1C041C;
+        }
+
+        #html-content-type-area .info h2 {
+            margin: 0;
+            color: #39DFD4;
+            font-family: 'Jost', sans-serif;
+            font-size: 28px;
+            font-weight: 600;
+            line-height: 100%;
+            letter-spacing: 0;
+            text-align: center;
+        }
+
+        #html-content-type-area .info h5 {
+            margin: 0;
+            color: #fff;
+            font-family: 'Jost', sans-serif;
+            font-size: 20px;
+            font-weight: 500;
+            line-height: 100%;
+            letter-spacing: 0;
+            text-align: center;
+        }
+
+        #html-content-type-area .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 179px;
+            height: 44px;
+            gap: 8px;
+            padding: 10px 18px;
+            border-radius: 24px;
+            background: linear-gradient(116.06deg, #8609E5 6.54%, #8F71FA 43.91%, #863AD6 60.26%, #5236B7 76.32%);
+            color: #fff;
+            font-family: 'Jost', sans-serif;
+            font-size: 16px;
+            font-weight: 600;
+            line-height: 100%;
+            letter-spacing: 0;
+            text-align: center;
+            text-decoration: none;
+        }
+
+        #html-content-type-area .card {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 20px;
+            padding: 25px;
+            border-radius: 16px;
+            background:
+                radial-gradient(circle at top left, rgba(105, 38, 148, 0.6) 0%, transparent 120px),
+                #1C041C;
+        }
+
+        #html-content-type-area .text {
+            display: flex;
+            flex-direction: column;
+            gap: 35px;
+            max-width: 500px;
+            color: #EAECF0;
+        }
+
+        #html-content-type-area .text h3 {
+            margin: 0;
+            color: #39DFD4;
+            font-family: 'Jost', sans-serif;
+            font-size: 24px;
+            font-weight: 600;
+            line-height: 100%;
+            letter-spacing: 0;
+        }
+
+        #html-content-type-area .text ul {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            margin: 0;
+            padding-left: 0;
+            list-style: none;
+            opacity: 0.9;
+        }
+
+        #html-content-type-area .text li {
+            position: relative;
+            margin: 0;
+            padding-left: 28px;
+            font-family: 'Jost', sans-serif;
+            font-size: 16px;
+            font-weight: 400;
+            line-height: 100%;
+            letter-spacing: 0;
+        }
+
+        #html-content-type-area .text li::before {
+            content: "\2713";
+            position: absolute;
+            top: 0;
+            left: 0;
+        }
+
+        #html-content-type-area .text b {
+            font-family: 'Jost', sans-serif;
+            font-size: 16px;
+            font-weight: 700;
+            line-height: 100%;
+            letter-spacing: 0;
+        }
+
+        #html-content-type-area .card img {
+            width: 447px;
+            border-radius: 8px;
+        }
+
+        #html-content-type-area .bottom {
+            text-align: center;
+        }
+
+        @media (max-width: 768px) {
+            #html-content-type-area .container {
+                gap: 40px;
+                padding: 20px 16px;
+            }
+
+            #html-content-type-area .info {
+                width: 100%;
+                max-width: 100%;
+                margin: 0 auto;
+                padding: 24px 20px;
+            }
+
+            #html-content-type-area .info h2 {
+                font-size: 18px;
+            }
+
+            #html-content-type-area .info h5 {
+                font-size: 16px;
+            }
+
+            #html-content-type-area .info h5:nth-of-type(2) {
+                font-size: 14px;
+            }
+
+            #html-content-type-area .card {
+                flex-direction: column;
+                align-items: stretch;
+                text-align: left;
+            }
+
+            #html-content-type-area .text {
+                gap: 24px;
+                width: 100%;
+                max-width: 100%;
+                text-align: left;
+            }
+
+            #html-content-type-area .text h3 {
+                font-size: 22px;
+                text-align: left;
+            }
+
+            #html-content-type-area .text ul,
+            #html-content-type-area .text li {
+                text-align: left;
+            }
+
+            #html-content-type-area .text li,
+            #html-content-type-area .text b {
+                font-size: 15px;
+                line-height: 140%;
+            }
+
+            #html-content-type-area .card img {
+                width: 100%;
+            }
+
+            #html-content-type-area .btn {
+                width: 100%;
+                max-width: 100%;
+            }
+        }
+
+        @media (max-width: 390px) {
+            #html-content-type-area .info {
+                width: min(100%, 358px);
+            }
+        }
+    </style>
 </head>
 
 <body>
-
-    <div class="container">
-
-        <div class="banner">
-            <picture>
-                <source media="(max-width: 768px)" srcset="img/mobile_EN.png">
-                <img src="img/Desktop_EN.png" alt="Tournament banner">
-            </picture>
-        </div>
-
-        <div class="info">
-            <h2>Your victories bring real rewards.</h2>
-            <h5>Place high in the leaderboard, and your cash prize is credited automatically at the end of the tournament.</h5>
-            <h5>Every spin can move you toward real money.</h5>
-
-            <a href="#" class="btn">To Tournaments!</a>
-        </div>
-
-        <div class="card">
-            <div class="text">
-                <h3>Join the Tournament</h3>
-                <ul>
-                    <li><b>Step 1:</b> Tap "Join".</li>
-                    <li>This is the key step — without joining, your points won’t count.</li>
-                    <li>Once you tap the button, you officially enter the tournament.</li>
-                </ul>
+    <div id="html-content-type-area">
+        <div class="container">
+            <div class="banner">
+                <picture>
+                    <source media="(max-width: 768px)"
+                        srcset="https://lukscasino.com/content/uploads/mobile_EN_luks.png">
+                    <img src="https://lukscasino.com/content/uploads/Desktop_EN_luks.png" alt="Tournament banner">
+                </picture>
             </div>
-            <img src="img/1.gif">
-        </div>
 
-        <div class="card">
-            <div class="text">
-                <h3>Know the Dates</h3>
-                <ul>
-                    <li><b>Step 2:</b> Check the start and end dates.</li>
-                    <li>You’ll find them on the Tournament Page.</li>
-                    <li>Don’t miss the start — and remember, all prizes are paid after the tournament ends.</li>
-                </ul>
+            <div class="info">
+                <h2>Your victories bring real rewards.</h2>
+                <h5>Place high in the leaderboard, and your cash prize is credited automatically at the end of the
+                    tournament.</h5>
+                <h5>Every spin can move you toward real money.</h5>
+                <a href="#" class="btn">To Tournaments!</a>
             </div>
-            <img src="img/2.gif">
-        </div>
 
-        <div class="card">
-            <div class="text">
-                <h3>Play the Right Slots</h3>
-                <ul>
-                    <li><b>Step 3:</b> Only selected slots give points.</li>
-                    <li>See the full list on the Tournament Page.</li>
-                </ul>
+            <div class="card">
+                <div class="text">
+                    <h3>Join the Tournament</h3>
+                    <ul>
+                        <li><b>Step 1:</b> Tap "Join".</li>
+                        <li>This is the key step without joining, your points will not count.</li>
+                        <li>Once you tap the button, you officially enter the tournament.</li>
+                    </ul>
+                </div>
+                <img src="https://lukscasino.com/content/uploads/4246b6cd24f960d44be2bc837979895dc1d8e1d4_f1d986d7f3.gif"
+                    alt="Join the tournament">
             </div>
-            <img src="img/3.gif">
-        </div>
 
-        <div class="card">
-            <div class="text">
-                <h3>Earn Points with Bets</h3>
-                <ul>
-                    <li><b>Step 4:</b> Place bets to earn points.</li>
-                    <li>The higher your bet, the more points you receive.</li>
-                    <li>Minimum bet applies.</li>
-                </ul>
+            <div class="card">
+                <div class="text">
+                    <h3>Know the Dates</h3>
+                    <ul>
+                        <li><b>Step 2:</b> Check the start and end dates.</li>
+                        <li>You will find them on the Tournament Page.</li>
+                        <li>Do not miss the start, and remember all prizes are paid after the tournament ends.</li>
+                    </ul>
+                </div>
+                <img src="https://lukscasino.com/content/uploads/a60afec140f8bc97624782b4a3ac4c7dc50dfc8b_a1ec6b44a2.gif"
+                    alt="Know the dates">
             </div>
-            <img src="img/4.gif">
-        </div>
 
-        <div class="card">
-            <div class="text">
-                <h3>Track Your Progress</h3>
-                <ul>
-                    <li><b>Step 5:</b> Climb the leaderboard.</li>
-                    <li>Track progress in real time.</li>
-                </ul>
+            <div class="card">
+                <div class="text">
+                    <h3>Play the Right Slots</h3>
+                    <ul>
+                        <li><b>Step 3:</b> Only selected slots give points.</li>
+                        <li>See the full list on the Tournament Page.</li>
+                    </ul>
+                </div>
+                <img src="https://lukscasino.com/content/uploads/72601e67fc1472bef82e851f1830ba3bed7754fb_03edd928c9.gif"
+                    alt="Play the right slots">
             </div>
-            <img src="img/5.gif">
-        </div>
 
-        <div class="bottom">
-            <a href="#" class="btn">To Tournaments!</a>
-        </div>
+            <div class="card">
+                <div class="text">
+                    <h3>Earn Points with Bets</h3>
+                    <ul>
+                        <li><b>Step 4:</b> Place bets to earn points.</li>
+                        <li>The higher your bet, the more points you receive.</li>
+                        <li>Minimum bet applies.</li>
+                    </ul>
+                </div>
+                <img src="https://lukscasino.com/content/uploads/bec62cc2265d27fe4c4e38a91f12023add22ffcf_bf556a93aa.gif"
+                    alt="Earn points with bets">
+            </div>
 
+            <div class="card">
+                <div class="text">
+                    <h3>Track Your Progress</h3>
+                    <ul>
+                        <li><b>Step 5:</b> Climb the leaderboard.</li>
+                        <li>Track progress in real time.</li>
+                    </ul>
+                </div>
+                <img src="https://lukscasino.com/content//uploads/82dbf863e882bec95539045fcd4a241adfce4813_6a933f1c5c.gif"
+                    alt="Track your progress">
+            </div>
+
+            <div class="bottom">
+                <a href="#" class="btn">To Tournaments!</a>
+            </div>
+        </div>
     </div>
-
 </body>
 
 </html>
